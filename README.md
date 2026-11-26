@@ -42,14 +42,14 @@ venv\Scripts\activate
 pip install Django
 ```
 
-![ ](images/1.PNG)
+![ ](images/1.jpg)
 
 *Рисунок 1 – Установка Django в виртуальном окружении*
 
 ### 4. Проверка установленных пакетов
 Запустим команду pip list для проверки установленных библиотек.
 
-![ ](images/01.jpg)
+![ ](images/2.jpg)
 
 *Рисунок 2 – Проверка установленных пакетов*
 
@@ -75,7 +75,7 @@ python manage.py runserver
 ```
 Сервер запущен на http://127.0.0.1:8000/. При переходе по адресу отображается стартовая страница Django.
 
-![ ](images/6.PNG)
+![ ](images/3.PNG)
 
 *Рисунок 3 – Запуск сервера разработки и отображение стартовой страницы*
 
@@ -85,7 +85,7 @@ python manage.py runserver
 ```bash
 python manage.py startapp news
 ```
-![ ](images/2.PNG)
+![ ](images/4.jpg)
 
 *Рисунок 4 – Создание приложения news командой*
 
@@ -98,7 +98,7 @@ python manage.py startapp news
 
 Добавляем строчку 'news.apps.NewsConfig'.
 
-![ ](images/3.PNG)
+![ ](images/5.jpg)
 
 *Рисунок 5 – Регистрация приложения*
 
@@ -115,7 +115,7 @@ def index(request):
 ```
 Контроллер index создан.
 
-![ ](images/7.PNG)
+![ ](images/6.jpg)
 
 *Рисунок 6 – Код контроллера index*
 
@@ -135,7 +135,7 @@ urlpatterns = [
 ```
 Главный маршрут настроен.
 
-![ ](images/8.PNG)
+![ ](images/7.jpg)
 
 *Рисунок 7 – Настройка главного файла маршрутов*
 
@@ -154,7 +154,7 @@ urlpatterns = [
 ```
 Маршруты приложения настроены.
 
-![ ](images/9.PNG)
+![ ](images/8.jpg)
 
 *Рисунок 8 – Создание файла urls.py внутри приложения news*
 
@@ -164,7 +164,7 @@ urlpatterns = [
 Открываем браузер и переходим по адресу: http://127.0.0.1:8000/news/.
 Видим текст "Hello world".
 
-![ ](images/5.PNG)
+![ ](images/9.jpg)
 
 *Рисунок 9 – Результат открытия страницы*
 
@@ -175,7 +175,7 @@ urlpatterns = [
 def test(request):
     return HttpResponse("Тестовая страница")
 ```
-![ ](images/11.PNG)
+![ ](images/10.jpg)
 
 *Рисунок 10 – Добавление второй функции-контроллера test в views.py*
 
@@ -184,13 +184,13 @@ def test(request):
 ```python
 path('test/', views.test, name='test'),
 ```
-![ ](images/10.PNG)
+![ ](images/11.jpg)
 
 *Рисунок 11 – Добавление маршрута для test/ в файл news/urls.py*
 
 Переходим по адресу: http://127.0.0.1:8000/news/test/. Видим текст "Тестовая страница".
 
-![ ](images/12.PNG)
+![ ](images/12.jpg)
 
 *Рисунок 12 – Результат открытия страницы*
 
